@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "name": "Hiking Backpack 55L",
+    "price": 79.99,
+    "image": "/images/products/bags/bag1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Lightweight Daypack 25L",
+    "price": 39.99,
+    "image": "/images/products/bags/bag2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Waterproof Dry Bag 20L",
+    "price": 29.99,
+    "image": "/images/products/bags/bag3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Camping Duffel Bag 70L",
+    "price": 59.99,
+    "image": "/images/products/bags/bag4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Tactical Rucksack 45L",
+    "price": 69.99,
+    "image": "/images/products/bags/bag5.jpg"
+  }
+
+]
